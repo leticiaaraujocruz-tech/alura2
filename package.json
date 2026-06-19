@@ -1,0 +1,29 @@
+{
+  "name": "finmarket",
+  "version": "1.0.0",
+  "description": "Visualização interativa do mercado financeiro com p5.js",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000",
+    "serve": "python -m http.server 8000",
+    "dev": "live-server"
+  },
+  "keywords": [
+    "financeiro",
+    "mercado",
+    "p5js",
+    "visualização",
+    "dados",
+    "gráficos"
+  ],
+  "author": "FinMarket Development",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leticiaaraujocruz-tech/alura2"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
